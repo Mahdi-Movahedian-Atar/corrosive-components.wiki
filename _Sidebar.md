@@ -9,6 +9,7 @@ Form:
 * [Toggle Button](https://github.com/Mahdi-Movahedian-Atar/corrosive-components/wiki/Toggle-Button)
 * [Toggle Button Group](https://github.com/Mahdi-Movahedian-Atar/corrosive-components/wiki/Toggle-Button-Group)
 * [Slider](https://github.com/Mahdi-Movahedian-Atar/corrosive-components/wiki/Slider)
+
 Data Display:
 * [Avatar](https://github.com/Mahdi-Movahedian-Atar/corrosive-components/wiki/Avatar)
 * [Divider](https://github.com/Mahdi-Movahedian-Atar/corrosive-components/wiki/Divider)
@@ -18,6 +19,7 @@ Data Display:
 * [Scroll Panel](https://github.com/Mahdi-Movahedian-Atar/corrosive-components/wiki/Scroll-Panel)
 * [Tooltip](https://github.com/Mahdi-Movahedian-Atar/corrosive-components/wiki/Tooltip)
 * [Tree View](https://github.com/Mahdi-Movahedian-Atar/corrosive-components/wiki/Tree-View)
+
 Feedback:
 * [Badge](https://github.com/Mahdi-Movahedian-Atar/corrosive-components/wiki/Badge)
 * [Progress](https://github.com/Mahdi-Movahedian-Atar/corrosive-components/wiki/Progress)
