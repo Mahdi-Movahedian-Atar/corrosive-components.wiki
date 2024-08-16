@@ -1,4 +1,4 @@
-# File Input
+# Input
 ![image](https://github.com/user-attachments/assets/04e0db0e-0615-4843-929a-d6cf3723a3df)
 ## Example:
 ```
