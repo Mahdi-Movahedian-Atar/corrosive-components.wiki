@@ -1,6 +1,6 @@
 # Button
 ![image](https://github.com/user-attachments/assets/8b180f90-b4fc-4318-9821-436c5134e63b)
-Example:
+## Example:
 ```
 export const App = component$(() => {
   const handleClick = $(() => {
