@@ -1,5 +1,8 @@
 Welcome to the corrosive-components wiki!
 
+![image](https://github.com/user-attachments/assets/b1dbd33d-28ea-48b2-a904-fb5faad60986)
+
+
 You can help to support the project by donating to the wallet below.
 
 Thanks for supporting the project (and me).
